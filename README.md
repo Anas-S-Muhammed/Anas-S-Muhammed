@@ -6,7 +6,7 @@
 
 ### Data Analyst, Data Engineer and Applied ML builder
 
-Computer Science student at Albukhary International University (CGPA 3.69, Dean's List for six semesters). I build data pipelines that run on their own, analyses that stay honest about messy data, and machine learning projects that end up as working tools.
+Computer Science student at Albukhary International University. I build data pipelines that run on their own, analyses that stay honest about messy data, and machine learning projects that end up as working tools.
 
 **Open to six month internships in data engineering, data analytics and data science, March to September 2027.**
 
